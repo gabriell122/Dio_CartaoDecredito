@@ -1,0 +1,15 @@
+{
+  "name": "dio-cartao-bandeira",
+  "version": "1.0.0",
+  "description": "Identifica a bandeira de um cartão de crédito por número e valida com Luhn",
+  "main": "index.js",
+  "bin": {
+    "card-brand": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node ./test-runner.js || true"
+  },
+  "author": "",
+  "license": "MIT"
+}
